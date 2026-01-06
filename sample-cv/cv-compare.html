@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Compare Themes — Alex Carter CV</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#compare">Skip to comparison panels</a>
+  <header class="site-header"><div class="container header-inner"><div class="brand"><h1>Compare Themes</h1><p class="role">Alex Carter — Junior Programmer</p></div>
+    <nav class="primary-nav" role="navigation" aria-label="Top navigation"><a href="cv.html">CV</a><a href="cv-bold.html">Bold CV</a><a href="hobby-dd.html">Hobby</a></nav></div></header>
+
+  <main id="compare" class="container" role="main">
+    <div class="compare-container">
+      <div class="compare-panel" role="region" aria-label="Clean theme preview">
+        <div class="compare-toolbar">Clean Theme</div>
+        <iframe class="compare-iframe" src="cv.html" title="Clean theme preview"></iframe>
+      </div>
+      <div class="compare-panel" role="region" aria-label="Bold theme preview">
+        <div class="compare-toolbar">Bold Theme</div>
+        <iframe class="compare-iframe" src="cv-bold.html" title="Bold theme preview"></iframe>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><small>Use the links above to open individual previews.</small></div></footer>
+
+  <script>
+    const left=document.querySelector('.compare-iframe:nth-of-type(1)');const right=document.querySelector('.compare-iframe:nth-of-type(2)');
+    function trySync(){try{const ldoc=left.contentWindow.document;const rdoc=right.contentWindow.document;ldoc.addEventListener('scroll',()=>{right.contentWindow.scrollTo(0, ldoc.documentElement.scrollTop || ldoc.body.scrollTop);});rdoc.addEventListener('scroll',()=>{left.contentWindow.scrollTo(0, rdoc.documentElement.scrollTop || rdoc.body.scrollTop);});}catch(e){}
+    }
+    left.addEventListener('load', trySync);right.addEventListener('load', trySync);
+  </script>
+</body>
+</html>

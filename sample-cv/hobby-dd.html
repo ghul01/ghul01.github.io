@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dungeons & Dragons — Alex Carter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .dd-hero{padding:2rem 0;text-align:center}
+    .card{max-width:720px;margin:0 auto;background:rgba(0,0,0,0.03);padding:1rem;border-radius:10px}
+    .dice{font-size:2rem;margin:1rem}
+    .roll-btn{padding:.5rem 1rem;border-radius:8px;background:var(--accent);color:white;border:0}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand"><h1>Alex Carter</h1><p class="role">Dungeons & Dragons</p></div>
+      <nav class="primary-nav" role="navigation" aria-label="Hobby navigation"><a href="cv.html">Back to CV</a></nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="dd-hero"><h2>Adventures & Homebrew</h2><p class="muted">A playful corner showing campaign snippets and a dice roller.</p></section>
+    <section class="card"><h3>Dungeon Master's Notes</h3>
+      <p>Homebrew campaign: The Shattered Spire — urban intrigue with wilderness foraging.</p>
+      <h4>Player Character (sample)</h4>
+      <ul><li>Name: Mira Thorn</li><li>Class: Rogue</li><li>Level: 3</li></ul>
+      <div><button id="rollBtn" class="roll-btn">Roll a d20</button> <span id="diceResult" class="dice">—</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><small>Back to <a href="cv.html">CV</a></small></div></footer>
+
+  <script>
+    document.getElementById('rollBtn').addEventListener('click', ()=>{const n=Math.floor(Math.random()*20)+1;document.getElementById('diceResult').textContent=n;});
+  </script>
+</body>
+</html>

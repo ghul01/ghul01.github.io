@@ -1,0 +1,19 @@
+:root{
+  --bg:#fff; --text:#0b1220; --muted:#374151; --accent:#d946ef; --accent-2:#f97316;
+  --card:#fff0f6; --shadow:0 12px 30px rgba(13,12,49,0.12);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#071025; --text:#e6eef8; --muted:#9aa6b2; --accent:#7c3aed; --accent-2:#fb923c; --card:#0b1220 }
+}
+body{background:linear-gradient(180deg, #fff 0%, #fff7fb 100%);color:var(--text);}
+.site-header{border-bottom:0;background:transparent}
+.header-inner{padding:1rem 0}
+.brand h1{font-size:1.5rem;font-weight:700;letter-spacing:.5px}
+.brand .role{color:var(--accent);font-weight:600}
+.primary-nav a{color:var(--text);background:linear-gradient(90deg, rgba(217,70,239,0.12), rgba(249,115,22,0.06));padding:.5rem .75rem;border-radius:12px;font-weight:600}
+.primary-nav a:hover{transform:translateY(-2px);transition:transform .18s ease}
+.nav-toggle{font-weight:700}
+.job{background:var(--card);box-shadow:var(--shadow);border-radius:12px;padding:1.25rem}
+.hobby{background:linear-gradient(180deg, rgba(217,70,239,0.03), rgba(249,115,22,0.02));border-radius:12px;padding:1rem;box-shadow:0 8px 20px rgba(13,12,49,0.06)}
+h2{font-size:1.125rem;color:var(--accent);margin-top:0}
+@media (max-width:720px){.primary-nav{right:0;left:0;margin:0 1rem}}
